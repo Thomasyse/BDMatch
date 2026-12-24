@@ -8,7 +8,7 @@ A simple example of command line usage of BDMatchCore
 #include <iostream>
 #include "headers/BDMatchCore.h"
 
-constexpr const char* version = "1.1.6";
+constexpr const char* version = "1.2.2";
 
 void print(const char* in, const int64_t len) { // Encoded with system code page if len == -1, otherwise UTF-8
 	std::cout << in;

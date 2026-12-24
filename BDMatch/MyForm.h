@@ -696,7 +696,7 @@ namespace BDMatch {
 	private:
 		Match_Core_Return match(String^ sub_text, String^ tv_text, String^ bd_text);
 		int draw_pre(); 
-		Match_Core_Return BDMatch::MyForm::write_ass(const char* sub_path, const char* output_path,
+		Match_Core_Return write_ass(const char* sub_path, const char* output_path,
 			const char* encoded_tv_path, const char* encoded_bd_path);
 		int draw_pre(const Match_Core_Return &re);
 		int draw_chart();

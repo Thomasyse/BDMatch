@@ -11,14 +11,14 @@ namespace BDMatchUI
 {
     static class Constants
     {
-        public const string App_Version = "2.1.1";
-        public const string FFmpeg_Version = "7.1";
-        public const string FFTW_Version = "3.3.10";
-        public const string CopyRight_Year = "2025";
+        public const string App_Version = "2.1.2";
+        public const string FFmpeg_Version = "9.1";
+        public const string FFTW_Version = "3.3.11";
+        public const string CopyRight_Year = "2026";
     }
     static class AppResources
     {
-        public static readonly List<string> supported_languages = new List<string>(["zh-Hans-CN", "en-US"]);
+        public static readonly List<string> supported_languages = [.. (string[])["zh-Hans-CN", "en-US"]];
         // public static ResourceLoader m_resourceLoader;
         public static ResourceManager m_resourceManager;
         public static ResourceContext m_resourceContext;
